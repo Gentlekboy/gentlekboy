@@ -23,5 +23,5 @@ This README is the highlight reel, not the whole show.
 
 **Stack:** React Native, Expo, Next.js, TypeScript, Firebase, Supabase
 
-Open to new opportunities. Say hi: [email](mailto:gentlekboy@gmail.com) or
+Open to new opportunities. Say hi: [email](mailto:udoh.kufre.m@gmail.com) or
 [LinkedIn](https://www.linkedin.com/in/gentlekboy/).

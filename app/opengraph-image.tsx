@@ -15,9 +15,9 @@ export default function Image() {
           flexDirection: "column",
           justifyContent: "center",
           padding: "80px",
-          background: "#0F0E0C",
+          background: "#FAF7F2",
           backgroundImage:
-            "radial-gradient(700px circle at 20% 20%, rgba(232,161,68,0.16), transparent 60%)",
+            "radial-gradient(700px circle at 20% 20%, rgba(232,161,68,0.22), transparent 60%)",
         }}
       >
         <svg width="72" height="72" viewBox="0 0 100 100" fill="none">
@@ -40,9 +40,9 @@ export default function Image() {
           style={{
             marginTop: 32,
             fontSize: 96,
-            fontWeight: 600,
-            color: "#EDE8E0",
-            fontFamily: "serif",
+            fontWeight: 700,
+            color: "#1F1B16",
+            
             letterSpacing: "-0.02em",
           }}
         >
@@ -52,7 +52,7 @@ export default function Image() {
           style={{
             marginTop: 20,
             fontSize: 32,
-            color: "#A89F92",
+            color: "#5C5449",
             maxWidth: 900,
             lineHeight: 1.4,
           }}

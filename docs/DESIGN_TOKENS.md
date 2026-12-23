@@ -1,5 +1,11 @@
 # Design Tokens — Kufre Udoh Portfolio
 
+> **Superseded (Dec 2026):** the site is now light-themed, Inter-only, on a Brittany Chiang-style
+> two-column layout. `app/globals.css` is the source of truth for current values. Key rules that
+> changed: `--accent` (#9A5B0D) is the text-safe amber; brand amber #E8A144 is `--accent-bright`,
+> decoration only (about 2:1 on the light background, never for text). Fraunces and JetBrains Mono
+> are no longer loaded. The sections below describe the previous dark theme.
+
 Single source of truth for every visual value in the project. Implement these as CSS custom properties in `globals.css` and map them into the Tailwind theme. **Do not invent values not listed here.**
 
 Mood: **calm, cozy, modern**. Deep warm charcoal (never pure black), one amber accent used sparingly, generous space, typography doing the heavy lifting.

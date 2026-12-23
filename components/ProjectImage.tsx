@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import { Expand } from "lucide-react";
 import ImageLightbox from "./ImageLightbox";
 
@@ -29,11 +30,13 @@ export default function ProjectImage({
           clickable ? "cursor-pointer" : "cursor-default"
         }`}
       >
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
+        <Image
           src={src}
           alt={alt}
-          className="h-full w-full object-cover transition-transform duration-[var(--duration-base)] ease-[var(--ease-out)] group-hover:scale-105"
+          fill
+          // Thumbnails render at most 200px wide; this stops the browser fetching the 2160px original.
+          sizes="200px"
+          className="object-cover transition-transform duration-[var(--duration-base)] ease-[var(--ease-out)] group-hover:scale-105"
         />
         {clickable && (
           <span className="absolute bottom-3 right-3 flex h-8 w-8 items-center justify-center rounded-full bg-bg-elevated/80 text-text-secondary opacity-0 backdrop-blur-sm transition-opacity duration-[var(--duration-fast)] group-hover/image:opacity-100">

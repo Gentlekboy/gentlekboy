@@ -28,7 +28,7 @@ and arms touch, so it reads as K at any size, including 16px.
 
 | File | Use |
 |---|---|
-| `svg/fused-k.svg` | **In active use.** Used as the site favicon/app icon (`app/icon.tsx`) and the nav wordmark icon (`components/Nav.tsx`). |
+| `svg/fused-k.svg` | **In active use.** Used as the site favicon/app icon (`app/icon.tsx`) and the OG image (`app/opengraph-image.tsx`). |
 
 Flat `#E8A144` (the site's `--accent` token) on a transparent background,
 no gradients, so it drops onto any surface in the design system without
