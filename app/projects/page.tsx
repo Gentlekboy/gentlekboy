@@ -5,9 +5,15 @@ import { projects, projectLinks, gallery } from "@/content/projects";
 import ScreenshotsButton from "@/components/ScreenshotsButton";
 import Tag from "@/components/Tag";
 
+const description =
+  "Every app and site Kufre Udoh has shipped or is building: React Native mobile apps, Next.js and Angular web apps, with store links and screenshots.";
+
 export const metadata: Metadata = {
-  title: "Project archive, Kufre Udoh",
-  description: "Everything I've shipped or am building, solo builds and team contributions.",
+  title: "Project archive",
+  description,
+  alternates: { canonical: "/projects" },
+  openGraph: { title: "Project archive | Kufre Udoh", description, url: "/projects" },
+  twitter: { title: "Project archive | Kufre Udoh", description },
 };
 
 function LinkList({ project, className = "" }: { project: (typeof projects)[number]; className?: string }) {

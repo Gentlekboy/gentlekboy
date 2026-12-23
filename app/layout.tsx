@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import Spotlight from "@/components/Spotlight";
+import { site } from "@/lib/site";
 import "./globals.css";
 
 const inter = Inter({
@@ -11,25 +12,38 @@ const inter = Inter({
   display: "swap",
 });
 
-const siteUrl = "https://gentlekboy.vercel.app";
-const oneLiner =
-  "Software engineer crafting calm, dependable products, from resilient backends to interfaces that feel effortless.";
-
 export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl),
-  title: "Kufre Udoh, Software Engineer",
-  description: oneLiner,
+  metadataBase: new URL(site.url),
+  title: { default: site.title, template: `%s | ${site.name}` },
+  description: site.description,
+  applicationName: site.name,
+  authors: [{ name: site.name, url: site.url }],
+  creator: site.name,
+  keywords: [
+    "Kufre Udoh",
+    "Kufreabasi Udoh",
+    "React Native engineer",
+    "mobile engineer",
+    "software engineer Lagos",
+    "Nigeria",
+    "Next.js",
+    "TypeScript",
+  ],
+  alternates: { canonical: "/" },
   openGraph: {
-    title: "Kufre Udoh, Software Engineer",
-    description: oneLiner,
-    url: siteUrl,
-    siteName: "Kufre Udoh",
-    type: "website",
+    title: site.title,
+    description: site.description,
+    url: "/",
+    siteName: site.name,
+    locale: "en_US",
+    type: "profile",
+    firstName: "Kufre",
+    lastName: "Udoh",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Kufre Udoh, Software Engineer",
-    description: oneLiner,
+    title: site.title,
+    description: site.description,
   },
 };
 

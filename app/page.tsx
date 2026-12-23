@@ -4,6 +4,41 @@ import ExperienceList from "@/components/ExperienceList";
 import FeaturedProjects from "@/components/FeaturedProjects";
 import Building from "@/components/Building";
 import SiteFooter from "@/components/SiteFooter";
+import { site } from "@/lib/site";
+
+// Structured data so search engines and AI answer "who is Kufre Udoh" correctly.
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": `${site.url}/#person`,
+      name: site.name,
+      alternateName: site.alternateNames,
+      url: site.url,
+      image: `${site.url}/opengraph-image`,
+      email: `mailto:${site.email}`,
+      jobTitle: site.jobTitle,
+      description: site.description,
+      worksFor: { "@type": "Organization", name: site.employer.name, url: site.employer.url },
+      alumniOf: { "@type": "CollegeOrUniversity", name: site.education },
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: site.location.locality,
+        addressCountry: site.location.country,
+      },
+      knowsAbout: site.skills,
+      sameAs: Object.values(site.profiles),
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${site.url}/#website`,
+      url: site.url,
+      name: site.name,
+      publisher: { "@id": `${site.url}/#person` },
+    },
+  ],
+};
 
 const nav = [
   { id: "about", label: "About" },
@@ -17,6 +52,10 @@ const emphasis = "font-medium text-text-primary";
 export default function Home() {
   return (
     <div className="lg:flex lg:justify-between lg:gap-4">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
+      />
       <Header nav={nav} />
 
       <main id="content" className="pt-24 lg:w-[52%] lg:py-24">

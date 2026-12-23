@@ -3,11 +3,12 @@ import { Mail } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "./icons";
 import SectionNav, { type NavItem } from "./SectionNav";
 import Wordmark from "./Wordmark";
+import { site } from "@/lib/site";
 
 const socials = [
-  { href: "https://github.com/Gentlekboy", label: "GitHub", Icon: GithubIcon },
-  { href: "https://www.linkedin.com/in/gentlekboy/", label: "LinkedIn", Icon: LinkedinIcon },
-  { href: "mailto:udoh.kufre.m@gmail.com", label: "Email", Icon: Mail },
+  { href: site.profiles.github, label: "GitHub", Icon: GithubIcon },
+  { href: site.profiles.linkedin, label: "LinkedIn", Icon: LinkedinIcon },
+  { href: `mailto:${site.email}`, label: "Email", Icon: Mail },
 ];
 
 export default function Header({ nav }: { nav: NavItem[] }) {

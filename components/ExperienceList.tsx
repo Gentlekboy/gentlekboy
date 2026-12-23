@@ -1,5 +1,6 @@
 import { ArrowUpRight } from "lucide-react";
 import { experience } from "@/content/experience";
+import { site } from "@/lib/site";
 import HoverCard, { CardLink } from "./HoverCard";
 import { TagList } from "./Tag";
 
@@ -33,7 +34,7 @@ export default function ExperienceList() {
         ))}
       </ol>
       <a
-        href="https://www.linkedin.com/in/gentlekboy/"
+        href={site.profiles.linkedin}
         target="_blank"
         rel="noreferrer noopener"
         className="group inline-flex items-baseline font-semibold leading-tight text-text-primary hover:text-accent focus-visible:text-accent"
