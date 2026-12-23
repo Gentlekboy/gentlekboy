@@ -4,7 +4,7 @@
 
 A personal portfolio website for **Kufre Udoh**, software engineer. It showcases past project contributions, current work, and a "sneak peek" into ongoing projects. The site should feel **calm, cozy, and modern** — interactive without being noisy. Dark-first design with a warm amber accent.
 
-- **Owner:** Kufre Udoh (gentlekboy@gmail.com)
+- **Owner:** Kufre Udoh (udoh.kufre.m@gmail.com)
 - **Status:** Greenfield. This folder is the project root; scaffold the app directly into it.
 - **Companion doc:** `DESIGN_TOKENS.md` — the single source of truth for all visual values. Do not invent colors, fonts, spacing, or motion values; pull them from there.
 
